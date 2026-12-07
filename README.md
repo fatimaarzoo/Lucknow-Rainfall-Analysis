@@ -146,9 +146,5 @@ Open the rainfall prediction notebook and execute the cells to explore the analy
 - Experiment with additional time-series forecasting and classification models.
 - Improve rainy-day prediction performance through feature engineering and model tuning.
 
-## 👩‍💻 Author
 
-**Arzoo Fatima**
-
-B.Tech – Computer Science Engineering (AI & Data Science)
 
